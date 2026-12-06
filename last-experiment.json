@@ -1,6 +1,6 @@
 {
-  "experiment": "add-energy-efficiency",
-  "description": "エネルギー効率トラッキング",
-  "timestamp": "2026-11-29T00:14:19.338Z",
+  "experiment": "add-tower-optimization",
+  "description": "タワーのターゲット選択を最適化",
+  "timestamp": "2026-12-06T00:47:20.877Z",
   "status": "applied"
 }

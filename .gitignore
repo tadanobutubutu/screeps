@@ -62,3 +62,13 @@ docs/plato-report/
 scripts/__pycache__/
 issue_list.txt
 scratch/
+
+# Generated issue exports (prevent TODO-scanner recursion:
+# automaintainer-bot rescanning exported issue text created
+# tens of thousands of duplicate TODO-of-TODO issues synced to Linear)
+.issuework/
+*.issue-export.jsonl
+fixed_any_open.jsonl
+issue_export*.jsonl
+pr_list.json
+pr_list.txt

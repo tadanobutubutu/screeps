@@ -19,7 +19,7 @@
     "eslint": "^10.17.0",
     "jest": "^30.5.0",
     "jest-junit": "^17.0.0",
-    "testdriverai": "^7.11.85-canary",
+    "testdriverai": "^7.11.316",
     "vitest": "^5.1.2"
   },
   "license": "MIT",

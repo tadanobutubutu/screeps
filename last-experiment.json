@@ -1,6 +1,6 @@
 {
-  "experiment": "add-tower-optimization",
-  "description": "タワーのターゲット選択を最適化",
-  "timestamp": "2026-12-13T07:52:50.810Z",
+  "experiment": "optimize-pathfinding-cache",
+  "description": "経路探索キャッシュを最適化",
+  "timestamp": "2026-12-19T21:54:25.662Z",
   "status": "applied"
 }
